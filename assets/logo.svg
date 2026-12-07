@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="flag">
+      <rect x="3" y="3" width="122" height="122" rx="27"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#flag)">
+    <rect width="128" height="128" fill="#032EA1"/>
+    <path d="M0 33h128v62H0z" fill="#E00025"/>
+    <g fill="#FFFFFF">
+      <path d="M25 67h78v6H25z"/>
+      <path d="M31 60h66v7H31z"/>
+      <path d="M38 54h52v6H38z"/>
+      <path d="M42 54V43l-5-5v-5l7-7 7 7v5l-4 5v11z"/>
+      <path d="M54 54V36l-5-5v-5l7-8 8 8v5l-5 5v18z"/>
+      <path d="M66 54V36l-5-5v-5l8-8 7 8v5l-5 5v18z"/>
+      <path d="M79 54V43l-4-5v-5l7-7 7 7v5l-5 5v11z"/>
+      <path d="M47 48h34v6H47z"/>
+    </g>
+    <path d="M64 77v20m-11-9 11 11 11-11M49 105h30"
+          fill="none" stroke="#03215F" stroke-width="12"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M64 77v20m-11-9 11 11 11-11M49 105h30"
+          fill="none" stroke="#FFFFFF" stroke-width="6.5"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="3" y="3" width="122" height="122" rx="27"
+        fill="none" stroke="#031B5C" stroke-width="5"/>
+</svg>
